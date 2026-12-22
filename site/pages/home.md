@@ -4,7 +4,28 @@ description: "Before explaining a failure or choosing an engineering change, sep
 order: 0
 ---
 
-<section class="value-hero" aria-label="Gap Last overview"><div class="value-intro"><p class="value-kind">Investigation and engineering assessment methods for your agent</p><h1 class="hero-phrased"><span class="hero-phrase">Investigate the question</span> <span class="hero-phrase">before choosing the answer.</span></h1><p class="value-lede">Before explaining a failure or choosing an engineering change, separate what you observed, what you want to achieve, and what remains unknown. Gap Last helps you find the next useful check or a recommendation supported by the evidence.</p><div class="cta-row"><a class="cta cta-primary" href="#four-lines-no-tool-required">Try the four-line exercise</a><a class="cta cta-secondary" href="#a-worked-incident-illustrative">See the incident example</a></div><p class="value-limit">No install is needed for the exercise. Agent skills preserve the order. The CLI validates reconstruction files without calling a model.</p></div><figure class="value-proof"><figcaption>Illustrative example</figcaption><p><strong>Starting point</strong><br>The same commit fails twice on CI, then passes without a code change.</p><div class="value-result"><p><strong>What you get</strong><br>Known: the source did not change. Unknown: why did unlink fail on two runs?</p></div><p>Inspect the relevant logs before adopting a story about a reused runner.</p><p class="value-note">Illustrative incident. A plausible hypothesis is not an established cause.</p></figure></section>
+<section class="stage" aria-label="Gap Last overview">
+<div class="slab known">
+<h1><span class="half">Investigate the question</span> <span class="visually-hidden">before choosing the answer.</span></h1>
+<p class="say">Before explaining a failure or choosing an engineering change, separate what you observed, what you want to achieve, and what remains unknown.</p>
+<a class="cta" href="#four-lines-no-tool-required">Try the four-line exercise</a>
+<div class="lines">
+<div><p>What happened, as tightly as you can say it</p><p class="chalk">The same commit failed twice on CI, then passed. No code changed.</p></div>
+<div><p>What the evidence rules out</p><p class="chalk">A change to the test source. Every run used the same commit.</p></div>
+</div>
+</div>
+<div class="slab unknown">
+<span class="half" aria-hidden="true">before choosing the answer.</span>
+<p class="say">Gap Last helps you find the next useful check, or a recommendation the evidence supports. The space between what you know and what you’d like to say stays open.</p>
+<button class="write" type="button" hidden>Write line 3</button>
+<div class="lines" aria-live="polite">
+<div><p>The gap that is left, as a question</p><p class="chalk">Why did unlink fail on two of three runs?</p></div>
+<div><p>Is “who caused it?” even the right question yet?</p><p class="chalk">Not yet. Read the runner logs before naming a cause.</p></div>
+</div>
+</div>
+</section>
+
+No install is needed for the exercise, and the incident above is illustrative. Agent skills preserve the order. The CLI validates reconstruction files without calling a model.
 
 [Investigating an incident? Use reconstruction.](/method) · [Planning a feature or refactor? Use the engineering pass.](/engineering)
 
@@ -77,3 +98,5 @@ The name is [Gap Last, not Last Gap](/posts/2026-09-23-gap-last-is-not-the-last-
 Chesterton's Fence says find out why the fence stands before you clear it away. Gap Last stands on [the other side of that fence](/posts/2026-09-04-the-other-side-of-chestertons-fence): name the gap before you build one. Both refuse a cause written down ahead of the question.
 
 Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+
+<script src="/lines.js" defer></script>
