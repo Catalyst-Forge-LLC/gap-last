@@ -36,4 +36,4 @@ The order, at three lengths, is on [the Gap Last method](/method). The four-line
 - Primary start: skill ZIP or [GitHub](https://github.com/Catalyst-Forge-LLC/gap-last)
 - npm `gaplast`: name hold as of 10 September 2026, not the implementation
 
-Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+Built by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT.

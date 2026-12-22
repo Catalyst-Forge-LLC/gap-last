@@ -4,23 +4,23 @@ description: "Before explaining a failure or choosing an engineering change, sep
 order: 0
 ---
 
-<section class="stage" aria-label="Gap Last overview">
+<section class="stage" data-demo="case=basement" aria-label="Gap Last overview">
 <div class="slab known">
 <h1><span class="half">Investigate the question</span> <span class="visually-hidden">before choosing the answer.</span></h1>
 <p class="say">Before explaining a failure or choosing an engineering change, separate what you observed, what you want to achieve, and what remains unknown.</p>
 <a class="cta" href="#four-lines-no-tool-required">Try the four-line exercise</a>
 <div class="lines">
-<div><p>What happened, as tightly as you can say it</p><p class="chalk">The same commit failed twice on CI, then passed. No code changed.</p></div>
-<div><p>What the evidence rules out</p><p class="chalk">A change to the test source. Every run used the same commit.</p></div>
+<label class="picker">Example <select data-pick="case"><option value="basement">A wet basement</option><option value="orders">Three wrong orders</option><option value="ci">A failed software test</option></select></label>
+<div><p>What happened, as tightly as you can say it</p><p class="chalk" data-show="case=basement">The basement flooded twice this month, both times after heavy rain.</p><p class="chalk" data-show="case=orders" hidden>Three orders went out wrong on Saturday: two from the website, one by phone.</p><p class="chalk" data-show="case=ci" hidden>The same commit failed twice on CI, then passed. No code changed.</p></div>
+<div><p>What the evidence rules out</p><p class="chalk" data-show="case=basement">A steady pipe leak. It would show on dry days too.</p><p class="chalk" data-show="case=orders" hidden>A fault in the website alone. The phone order was wrong too.</p><p class="chalk" data-show="case=ci" hidden>A change to the test source. Every run used the same commit.</p></div>
 </div>
 </div>
 <div class="slab unknown">
 <span class="half" aria-hidden="true">before choosing the answer.</span>
 <p class="say">Gap Last helps you find the next useful check, or a recommendation the evidence supports. The space between what you know and what you’d like to say stays open.</p>
-<button class="write" type="button" hidden>Write line 3</button>
 <div class="lines" aria-live="polite">
-<div><p>The gap that is left, as a question</p><p class="chalk">Why did unlink fail on two of three runs?</p></div>
-<div><p>Is “who caused it?” even the right question yet?</p><p class="chalk">Not yet. Read the runner logs before naming a cause.</p></div>
+<div><p>The gap that is left, as a question</p><p class="chalk" data-show="case=basement">Where does the rainwater get in?</p><p class="chalk" data-show="case=orders" hidden>What did all three pass through after they were placed?</p><p class="chalk" data-show="case=ci" hidden>Why did unlink fail on two of three runs?</p></div>
+<div><p>Is “who caused it?” even the right question yet?</p><p class="chalk" data-show="case=basement">Not yet. Watch the gutters in the next storm before blaming the roofer.</p><p class="chalk" data-show="case=orders" hidden>Not yet. Check the packing list before naming a person.</p><p class="chalk" data-show="case=ci" hidden>Not yet. Read the runner logs before naming a cause.</p></div>
 </div>
 </div>
 </section>
@@ -97,6 +97,7 @@ The name is [Gap Last, not Last Gap](/posts/2026-09-23-gap-last-is-not-the-last-
 
 Chesterton's Fence says find out why the fence stands before you clear it away. Gap Last stands on [the other side of that fence](/posts/2026-09-04-the-other-side-of-chestertons-fence): name the gap before you build one. Both refuse a cause written down ahead of the question.
 
-Built by [Catalyst Forge LLC](https://www.catalystforge.com). MIT.
+Built by [Catalyst Forge LLC](https://catalystforge.com/tools/). MIT.
 
+<script src="/demo.js" defer></script>
 <script src="/lines.js" defer></script>
